@@ -14,6 +14,6 @@ The course covers sensing principles for robotics, sensor fabrication and smart 
 | `Lab/` | Arduino tutorials, laboratory instructions, report templates, and reports |
 | `Reading Materials/` | Supplementary papers and robotics reference chapters |
 | `Group Report/` | Group project brief, report templates, reports, presentations, and speaking notes |
-| `Exam/` | Course examination practice questions |
+| `Final Exam/` | Examination practice questions, answers, and revision materials |
 
 The group project materials include work on plantar pressure sensing. Personal translations and revision materials are included for study.
